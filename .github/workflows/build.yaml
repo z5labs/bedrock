@@ -37,14 +37,14 @@ jobs:
             cache-dependency-path: '**/go.sum'
 
         - name: Lint Go Code (bedrock)
-          uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9
+          uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
           with:
             version: v2.16.0
             skip-cache: false
 
         - name: Lint Go Code (fit)
           if: ${{ !cancelled() }}
-          uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9
+          uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
           with:
             version: v2.16.0
             skip-cache: false
@@ -52,7 +52,7 @@ jobs:
 
         - name: Lint Go Code (circuit)
           if: ${{ !cancelled() }}
-          uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9
+          uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
           with:
             version: v2.16.0
             skip-cache: false
@@ -60,7 +60,7 @@ jobs:
 
         - name: Lint Go Code (retry)
           if: ${{ !cancelled() }}
-          uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9
+          uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
           with:
             version: v2.16.0
             skip-cache: false
@@ -68,7 +68,7 @@ jobs:
 
         - name: Lint Go Code (host)
           if: ${{ !cancelled() }}
-          uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9
+          uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
           with:
             version: v2.16.0
             skip-cache: false
@@ -76,7 +76,7 @@ jobs:
 
         - name: Lint Go Code (pki)
           if: ${{ !cancelled() }}
-          uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9
+          uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
           with:
             version: v2.16.0
             skip-cache: false
